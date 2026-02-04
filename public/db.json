@@ -1,0 +1,74 @@
+{
+  "Parts": [
+    {
+      "id": "1",
+      "name": "Filtro De Alto Flujo",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_616777-MCO73243288289_122023-F.webp",
+      "description": "Morbi ornare augue nisl, vel elementum dui mollis vel. Curabitur non ex id eros fermentum hendrerit.",
+      "price": 299
+    },
+    {
+      "id": "2",
+      "name": "Rin 20 Para Toyota Prado Hilux Fortuner 4 Runner - Set X4",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_971635-MCO76392584025_052024-F.webp",
+      "description": "Morbi ornare augue nisl, vel elementum dui mollis vel. Curabitur non ex id eros fermentum hendrerit.",
+      "price": 349
+    },
+    {
+      "id": "3",
+      "name": "Radio Con Pantalla",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_992320-MCO80220962120_112024-F.webp",
+      "description": "Morbi ornare augue nisl, vel elementum dui mollis vel. Curabitur non ex id eros fermentum hendrerit.",
+      "price": 329
+    },
+    {
+      "id": "4",
+      "name": "Ala Universal Del Alerón",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_912081-CBT80996445893_112024-F.webp",
+      "description": "Morbi ornare augue nisl, vel elementum dui mollis vel. Curabitur non ex id eros fermentum hendrerit.",
+      "price": 299
+    },
+    {
+      "id": "5",
+      "name": "Tubo Para Filtro Aire Alto Rendimiento Tipo Fibra Carbón",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_689031-MCO85351177750_062025-F.webp",
+      "description": "Morbi ornare augue nisl, vel elementum dui mollis vel. Curabitur non ex id eros fermentum hendrerit.",
+      "price": 399
+    },
+    {
+      "id": "6",
+      "name": "Farola Izquierda Mazda 3 Touring 2015 A 2016",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_814309-MCO89966806841_082025-F.webp",
+      "description": "Morbi ornare augue nisl, vel elementum dui mollis vel. Curabitur non ex id eros fermentum hendrerit.",
+      "price": 329
+    },
+    {
+      "id": "7",
+      "name": "Llantas En Promoción Rin 13 X2 Pcr Powertrac 175/70r13 82t",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_660504-MLA84550850584_052025-F.webp",
+      "description": "Morbi ornare augue nisl, vel elementum dui mollis vel. Curabitur non ex id eros fermentum hendrerit.",
+      "price": 349
+    },
+    {
+      "id": "8",
+      "name": "Gato Hidráulico Tipo Zorra 2 Toneladas Truper GAPA-2E 14944",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_781060-MLA84838552681_052025-F.webp",
+      "description": "Morbi ornare augue nisl, vel elementum dui mollis vel. Curabitur non ex id eros fermentum hendrerit.",
+      "price": 379
+    },
+    {
+      "id": "9",
+      "name": "Monitor Obd2 Temperatura Chevrolet Cobalt Sail Spark Sonic.",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_902067-MCO76515443168_052024-F.webp",
+      "description": "Morbi ornare augue nisl, vel elementum dui mollis vel. Curabitur non ex id eros fermentum hendrerit.",
+      "price": 289
+    },
+    {
+      "id": "10",
+      "name": "Parlantes 5 pulgadas Focal",
+      "image": "https://tienda.lujoseltrapiche.com/cdn/shop/files/Parlante_5_pulgadas_Focal_1.png?v=1753129000&width=1946",
+      "description": "Morbi ornare augue nisl, vel elementum dui mollis vel. Curabitur non ex id eros fermentum hendrerit.",
+      "price": 500
+    }
+  ]
+}
